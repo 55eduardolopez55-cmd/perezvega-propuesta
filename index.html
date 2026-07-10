@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>P�rez Vega Abogados | Estrategia LinkedIn</title>
+    <title>Pérez Vega Abogados | Estrategia LinkedIn</title>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -18,19 +18,10 @@
             --text-medium: #4A4A5A;
             --text-light: #8A8A9A;
             --white: #FFFFFF;
-            --success: #2D8B5E;
         }
- 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
- 
-        html {
-            scroll-behavior: smooth;
-        }
- 
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
         body {
             font-family: 'Inter', sans-serif;
             background: var(--cream);
@@ -38,7 +29,7 @@
             line-height: 1.6;
             overflow-x: hidden;
         }
- 
+
         .hero {
             min-height: 100vh;
             background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 50%, var(--navy-medium) 100%);
@@ -49,36 +40,28 @@
             overflow: hidden;
             padding: 2rem;
         }
- 
         .hero::before {
             content: '';
             position: absolute;
-            top: -50%;
-            right: -20%;
-            width: 80%;
-            height: 200%;
+            top: -50%; right: -20%;
+            width: 80%; height: 200%;
             background: radial-gradient(ellipse, rgba(201,168,76,0.08) 0%, transparent 70%);
             pointer-events: none;
         }
- 
         .hero::after {
             content: '';
             position: absolute;
-            bottom: 0;
-            left: 0;
-            right: 0;
+            bottom: 0; left: 0; right: 0;
             height: 200px;
             background: linear-gradient(to top, var(--cream), transparent);
             pointer-events: none;
         }
- 
         .hero-content {
             text-align: center;
             max-width: 900px;
             z-index: 2;
             position: relative;
         }
- 
         .hero-badge {
             display: inline-block;
             background: rgba(201,168,76,0.15);
@@ -91,9 +74,7 @@
             letter-spacing: 3px;
             text-transform: uppercase;
             margin-bottom: 2rem;
-            animation: fadeInDown 1s ease;
         }
- 
         .hero h1 {
             font-family: 'Playfair Display', serif;
             font-size: clamp(2.5rem, 6vw, 5rem);
@@ -101,22 +82,14 @@
             color: var(--white);
             line-height: 1.1;
             margin-bottom: 1.5rem;
-            animation: fadeInUp 1s ease 0.2s both;
         }
- 
-        .hero h1 span {
-            color: var(--gold);
-            font-style: italic;
-        }
- 
+        .hero h1 span { color: var(--gold); font-style: italic; }
         .hero-subtitle {
             font-size: clamp(1.1rem, 2.5vw, 1.5rem);
             color: rgba(255,255,255,0.7);
             font-weight: 300;
             margin-bottom: 3rem;
-            animation: fadeInUp 1s ease 0.4s both;
         }
- 
         .hero-cta {
             display: inline-flex;
             align-items: center;
@@ -129,39 +102,21 @@
             font-size: 1rem;
             text-decoration: none;
             transition: all 0.3s ease;
-            animation: fadeInUp 1s ease 0.6s both;
             border: 2px solid var(--gold);
         }
- 
         .hero-cta:hover {
             background: transparent;
             color: var(--gold);
             transform: translateY(-3px);
             box-shadow: 0 10px 40px rgba(201,168,76,0.3);
         }
- 
-        .hero-cta svg {
-            width: 20px;
-            height: 20px;
-            transition: transform 0.3s ease;
-        }
- 
-        .hero-cta:hover svg {
-            transform: translateX(5px);
-        }
- 
         .hero-stats {
             display: flex;
             justify-content: center;
             gap: 3rem;
             margin-top: 4rem;
-            animation: fadeInUp 1s ease 0.8s both;
         }
- 
-        .hero-stat {
-            text-align: center;
-        }
- 
+        .hero-stat { text-align: center; }
         .hero-stat-number {
             font-family: 'Playfair Display', serif;
             font-size: 2.5rem;
@@ -169,19 +124,16 @@
             color: var(--gold);
             display: block;
         }
- 
         .hero-stat-label {
             font-size: 0.8rem;
             color: rgba(255,255,255,0.5);
             text-transform: uppercase;
             letter-spacing: 2px;
         }
- 
+
         .nav {
             position: fixed;
-            top: 0;
-            left: 0;
-            right: 0;
+            top: 0; left: 0; right: 0;
             z-index: 1000;
             padding: 1.5rem 3rem;
             display: flex;
@@ -189,14 +141,12 @@
             align-items: center;
             transition: all 0.4s ease;
         }
- 
         .nav.scrolled {
             background: rgba(10,22,40,0.95);
             backdrop-filter: blur(20px);
             padding: 1rem 3rem;
             box-shadow: 0 2px 20px rgba(0,0,0,0.2);
         }
- 
         .nav-logo {
             font-family: 'Playfair Display', serif;
             font-size: 1.3rem;
@@ -204,17 +154,12 @@
             color: var(--white);
             text-decoration: none;
         }
- 
-        .nav-logo span {
-            color: var(--gold);
-        }
- 
+        .nav-logo span { color: var(--gold); }
         .nav-links {
             display: flex;
             gap: 2rem;
             list-style: none;
         }
- 
         .nav-links a {
             color: rgba(255,255,255,0.8);
             text-decoration: none;
@@ -223,37 +168,26 @@
             transition: color 0.3s ease;
             position: relative;
         }
- 
         .nav-links a::after {
             content: '';
             position: absolute;
-            bottom: -5px;
-            left: 0;
-            width: 0;
-            height: 2px;
+            bottom: -5px; left: 0;
+            width: 0; height: 2px;
             background: var(--gold);
             transition: width 0.3s ease;
         }
- 
-        .nav-links a:hover {
-            color: var(--gold);
-        }
- 
-        .nav-links a:hover::after {
-            width: 100%;
-        }
- 
+        .nav-links a:hover { color: var(--gold); }
+        .nav-links a:hover::after { width: 100%; }
+
         .section {
             padding: 6rem 2rem;
             max-width: 1200px;
             margin: 0 auto;
         }
- 
         .section-header {
             text-align: center;
             margin-bottom: 4rem;
         }
- 
         .section-label {
             display: inline-block;
             color: var(--gold);
@@ -263,7 +197,6 @@
             text-transform: uppercase;
             margin-bottom: 1rem;
         }
- 
         .section-title {
             font-family: 'Playfair Display', serif;
             font-size: clamp(2rem, 4vw, 3rem);
@@ -272,36 +205,27 @@
             line-height: 1.2;
             margin-bottom: 1rem;
         }
- 
         .section-subtitle {
             font-size: 1.1rem;
             color: var(--text-medium);
             max-width: 600px;
             margin: 0 auto;
         }
- 
-        .why-section {
-            background: var(--white);
-            position: relative;
-        }
- 
+
+        .why-section { background: var(--white); position: relative; }
         .why-section::before {
             content: '';
             position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
+            top: 0; left: 0; right: 0;
             height: 100px;
             background: linear-gradient(to bottom, var(--cream), transparent);
         }
- 
         .data-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
             gap: 2rem;
             margin-top: 3rem;
         }
- 
         .data-card {
             background: var(--cream);
             border-radius: 16px;
@@ -311,32 +235,22 @@
             transition: all 0.4s ease;
             border: 1px solid var(--cream-dark);
         }
- 
         .data-card::before {
             content: '';
             position: absolute;
-            top: 0;
-            left: 0;
-            width: 4px;
-            height: 100%;
+            top: 0; left: 0;
+            width: 4px; height: 100%;
             background: var(--gold);
             transition: width 0.4s ease;
         }
- 
-        .data-card:hover::before {
-            width: 100%;
-            opacity: 0.05;
-        }
- 
+        .data-card:hover::before { width: 100%; opacity: 0.05; }
         .data-card:hover {
             transform: translateY(-5px);
             box-shadow: 0 20px 60px rgba(10,22,40,0.1);
             border-color: var(--gold);
         }
- 
         .data-card-icon {
-            width: 50px;
-            height: 50px;
+            width: 50px; height: 50px;
             background: var(--navy);
             border-radius: 12px;
             display: flex;
@@ -346,7 +260,6 @@
             color: var(--gold);
             font-size: 1.5rem;
         }
- 
         .data-card-number {
             font-family: 'Playfair Display', serif;
             font-size: 2.5rem;
@@ -354,24 +267,18 @@
             color: var(--navy);
             margin-bottom: 0.5rem;
         }
- 
-        .data-card-number span {
-            color: var(--gold);
-        }
- 
+        .data-card-number span { color: var(--gold); }
         .data-card-title {
             font-size: 1.1rem;
             font-weight: 600;
             color: var(--navy);
             margin-bottom: 0.75rem;
         }
- 
         .data-card-text {
             font-size: 0.95rem;
             color: var(--text-medium);
             line-height: 1.7;
         }
- 
         .data-highlight {
             background: var(--navy);
             color: var(--white);
@@ -382,25 +289,20 @@
             position: relative;
             overflow: hidden;
         }
- 
         .data-highlight::before {
             content: '';
             position: absolute;
-            top: -50%;
-            left: -50%;
-            width: 200%;
-            height: 200%;
+            top: -50%; left: -50%;
+            width: 200%; height: 200%;
             background: radial-gradient(circle, rgba(201,168,76,0.1) 0%, transparent 50%);
             pointer-events: none;
         }
- 
         .data-highlight h3 {
             font-family: 'Playfair Display', serif;
             font-size: 2rem;
             margin-bottom: 1rem;
             position: relative;
         }
- 
         .data-highlight p {
             font-size: 1.1rem;
             opacity: 0.8;
@@ -408,14 +310,13 @@
             margin: 0 auto;
             position: relative;
         }
- 
+
         .objectives-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
             gap: 2rem;
             margin-top: 3rem;
         }
- 
         .objective-card {
             background: var(--white);
             border-radius: 16px;
@@ -425,32 +326,23 @@
             transition: all 0.4s ease;
             position: relative;
         }
- 
         .objective-card::after {
             content: '';
             position: absolute;
-            bottom: 0;
-            left: 50%;
+            bottom: 0; left: 50%;
             transform: translateX(-50%);
-            width: 0;
-            height: 3px;
+            width: 0; height: 3px;
             background: var(--gold);
             transition: width 0.4s ease;
             border-radius: 3px;
         }
- 
-        .objective-card:hover::after {
-            width: 80%;
-        }
- 
+        .objective-card:hover::after { width: 80%; }
         .objective-card:hover {
             transform: translateY(-5px);
             box-shadow: 0 20px 60px rgba(10,22,40,0.08);
         }
- 
         .objective-icon {
-            width: 60px;
-            height: 60px;
+            width: 60px; height: 60px;
             background: linear-gradient(135deg, var(--gold), var(--gold-light));
             border-radius: 50%;
             display: flex;
@@ -460,23 +352,760 @@
             font-size: 1.5rem;
             color: var(--navy);
         }
- 
         .objective-title {
             font-size: 1.2rem;
             font-weight: 600;
             color: var(--navy);
             margin-bottom: 0.75rem;
         }
- 
         .objective-kpi {
             font-size: 0.9rem;
             color: var(--gold);
             font-weight: 600;
             margin-bottom: 0.5rem;
         }
- 
         .objective-target {
             font-size: 1.5rem;
             font-weight: 700;
             color: var(--navy);
+            font-family: 'Playfair Display', serif;
+        }
 
+        .content-section {
+            background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+            color: var(--white);
+            position: relative;
+            overflow: hidden;
+            padding: 6rem 2rem;
+        }
+        .content-section .section-title { color: var(--white); }
+        .content-section .section-subtitle { color: rgba(255,255,255,0.7); }
+        .content-section .section-label { color: var(--gold); }
+        .content-week {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 16px;
+            padding: 2rem;
+            margin-bottom: 1.5rem;
+            transition: all 0.3s ease;
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .content-week:hover {
+            background: rgba(255,255,255,0.08);
+            border-color: var(--gold);
+        }
+        .content-week-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+        .content-week-badge {
+            background: var(--gold);
+            color: var(--navy);
+            padding: 0.25rem 1rem;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+        .content-week-title { font-size: 1.1rem; font-weight: 600; }
+        .content-week-desc { color: rgba(255,255,255,0.7); font-size: 0.95rem; }
+        .content-pieces {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 3rem;
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .content-piece {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 12px;
+            padding: 1.5rem;
+            transition: all 0.3s ease;
+        }
+        .content-piece:hover {
+            border-color: var(--gold);
+            transform: translateX(5px);
+        }
+        .content-piece-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 0.75rem;
+        }
+        .content-piece-type {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--gold);
+        }
+        .content-piece-freq {
+            font-size: 0.75rem;
+            color: rgba(255,255,255,0.5);
+            background: rgba(255,255,255,0.1);
+            padding: 0.2rem 0.6rem;
+            border-radius: 50px;
+        }
+        .content-piece-title { font-size: 1rem; font-weight: 600; margin-bottom: 0.5rem; }
+        .content-piece-desc { font-size: 0.9rem; color: rgba(255,255,255,0.6); }
+        .content-piece-time {
+            font-size: 0.8rem;
+            color: var(--gold);
+            margin-top: 0.75rem;
+            font-weight: 500;
+        }
+
+        .timeline { position: relative; padding: 2rem 0; }
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 2px; height: 100%;
+            background: linear-gradient(to bottom, var(--gold), var(--cream-dark));
+        }
+        .timeline-item {
+            display: flex;
+            justify-content: flex-end;
+            padding-right: 50%;
+            position: relative;
+            margin-bottom: 3rem;
+        }
+        .timeline-item:nth-child(even) {
+            justify-content: flex-start;
+            padding-right: 0;
+            padding-left: 50%;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 16px; height: 16px;
+            background: var(--gold);
+            border-radius: 50%;
+            border: 4px solid var(--cream);
+            z-index: 2;
+        }
+        .timeline-content {
+            background: var(--white);
+            border-radius: 16px;
+            padding: 2rem;
+            max-width: 400px;
+            margin: 0 2rem;
+            border: 1px solid var(--cream-dark);
+            box-shadow: 0 10px 40px rgba(10,22,40,0.05);
+            transition: all 0.3s ease;
+        }
+        .timeline-content:hover {
+            transform: scale(1.02);
+            box-shadow: 0 20px 60px rgba(10,22,40,0.1);
+            border-color: var(--gold);
+        }
+        .timeline-phase {
+            display: inline-block;
+            background: var(--navy);
+            color: var(--gold);
+            padding: 0.3rem 1rem;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+        }
+        .timeline-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            color: var(--navy);
+            margin-bottom: 0.5rem;
+        }
+        .timeline-desc { font-size: 0.95rem; color: var(--text-medium); }
+        .timeline-month {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--gold);
+            color: var(--navy);
+            padding: 0.25rem 1rem;
+            border-radius: 50px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            top: -10px;
+            z-index: 3;
+            white-space: nowrap;
+        }
+
+        .package-section {
+            background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+            color: var(--white);
+            position: relative;
+            overflow: hidden;
+            padding: 6rem 2rem;
+        }
+        .package-section::before {
+            content: '';
+            position: absolute;
+            top: -50%; right: -30%;
+            width: 80%; height: 200%;
+            background: radial-gradient(ellipse, rgba(201,168,76,0.1) 0%, transparent 60%);
+            pointer-events: none;
+        }
+        .package-card {
+            background: rgba(255,255,255,0.05);
+            border: 2px solid var(--gold);
+            border-radius: 24px;
+            padding: 4rem 3rem;
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            position: relative;
+            backdrop-filter: blur(10px);
+        }
+        .package-card::before {
+            content: 'RECOMENDADO';
+            position: absolute;
+            top: -15px; left: 50%;
+            transform: translateX(-50%);
+            background: var(--gold);
+            color: var(--navy);
+            padding: 0.5rem 2rem;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+        .package-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+        .package-client {
+            color: var(--gold);
+            font-size: 1rem;
+            font-weight: 500;
+            margin-bottom: 2rem;
+        }
+        .package-price {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            font-weight: 700;
+            color: var(--gold);
+            margin-bottom: 0.5rem;
+        }
+        .package-price-note {
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.6);
+            margin-bottom: 2rem;
+        }
+        .package-divider {
+            width: 60px; height: 3px;
+            background: var(--gold);
+            margin: 2rem auto;
+            border-radius: 3px;
+        }
+        .package-features {
+            list-style: none;
+            text-align: left;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        .package-features li {
+            padding: 0.75rem 0;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            font-size: 0.95rem;
+        }
+        .package-features li:last-child { border-bottom: none; }
+        .package-features li::before {
+            content: '✓';
+            color: var(--gold);
+            font-weight: 700;
+            flex-shrink: 0;
+            width: 24px; height: 24px;
+            background: rgba(201,168,76,0.2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+        }
+        .package-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            background: var(--gold);
+            color: var(--navy);
+            padding: 1.2rem 3rem;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            text-decoration: none;
+            margin-top: 2.5rem;
+            transition: all 0.3s ease;
+            border: 2px solid var(--gold);
+        }
+        .package-cta:hover {
+            background: transparent;
+            color: var(--gold);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 40px rgba(201,168,76,0.3);
+        }
+        .package-roi {
+            margin-top: 2rem;
+            padding: 1.5rem;
+            background: rgba(201,168,76,0.1);
+            border-radius: 12px;
+            border: 1px solid rgba(201,168,76,0.3);
+        }
+        .package-roi-text {
+            font-size: 0.95rem;
+            color: var(--gold-light);
+            line-height: 1.7;
+        }
+        .package-roi-text strong { color: var(--gold); }
+
+        .profiles-section {
+            background: var(--white);
+            padding: 4rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .profiles-card {
+            background: var(--cream);
+            border-radius: 16px;
+            padding: 2.5rem;
+            border: 1px solid var(--cream-dark);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .profiles-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: var(--navy);
+            margin-bottom: 1rem;
+        }
+        .profiles-card p {
+            color: var(--text-medium);
+            margin-bottom: 1rem;
+            line-height: 1.7;
+        }
+        .profiles-list {
+            list-style: none;
+            margin-top: 1rem;
+        }
+        .profiles-list li {
+            padding: 0.5rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+            color: var(--text-medium);
+            font-size: 0.95rem;
+        }
+        .profiles-list li::before {
+            content: '->';
+            position: absolute;
+            left: 0;
+            color: var(--gold);
+            font-weight: 700;
+        }
+
+        .footer {
+            background: var(--navy);
+            color: var(--white);
+            text-align: center;
+            padding: 3rem 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+        .footer-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+        .footer-logo span { color: var(--gold); }
+        .footer-text { color: rgba(255,255,255,0.5); font-size: 0.9rem; }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .hero-stats { flex-direction: column; gap: 1.5rem; }
+            .timeline::before { left: 20px; }
+            .timeline-item, .timeline-item:nth-child(even) {
+                justify-content: flex-start;
+                padding-right: 0;
+                padding-left: 50px;
+            }
+            .timeline-item::before { left: 20px; }
+            .timeline-content { margin: 0; max-width: 100%; }
+            .timeline-month { left: 20px; transform: none; }
+            .package-card { padding: 3rem 1.5rem; }
+            .package-price { font-size: 2.5rem; }
+        }
+
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: var(--cream); }
+        ::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: var(--navy); }
+    </style>
+<base target="_blank">
+</head>
+<body>
+
+    <nav class="nav" id="nav">
+        <a href="#" class="nav-logo">Perez Vega <span>Abogados</span></a>
+        <ul class="nav-links">
+            <li><a href="#why">Por que LinkedIn?</a></li>
+            <li><a href="#objectives">Objetivos</a></li>
+            <li><a href="#content">Contenido</a></li>
+            <li><a href="#timeline">Timeline</a></li>
+            <li><a href="#package">Propuesta</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">Propuesta Estrategica 2026</div>
+            <h1>
+                20 anos de trayectoria.<br>
+                <span>Una nueva era digital.</span>
+            </h1>
+            <p class="hero-subtitle">
+                Estrategia de presencia profesional en LinkedIn para posicionar a Perez Vega Abogados como referente de autoridad legal en Mexico.
+            </p>
+            <a href="#package" class="hero-cta">
+                Ver propuesta
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+                </svg>
+            </a>
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <span class="hero-stat-number">500M+</span>
+                    <span class="hero-stat-label">Usuarios LinkedIn</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-number">60M</span>
+                    <span class="hero-stat-label">Tomadores de decisiones</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-number">3x</span>
+                    <span class="hero-stat-label">Mas confianza B2B</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section why-section" id="why">
+        <div class="section-header">
+            <span class="section-label">Justificacion</span>
+            <h2 class="section-title">Por que LinkedIn es<br>imprescindible para un despacho legal?</h2>
+            <p class="section-subtitle">La data no miente. Los directivos, CFOs y duenos de empresas investigan en LinkedIn antes de contratar servicios legales.</p>
+        </div>
+
+        <div class="data-grid">
+            <div class="data-card fade-in">
+                <div class="data-card-icon">&#128202;</div>
+                <div class="data-card-number">81<span>%</span></div>
+                <div class="data-card-title">Investigan antes de contactar</div>
+                <div class="data-card-text">De los compradores B2B revisan redes sociales antes de elegir un proveedor de servicios profesionales.</div>
+            </div>
+
+            <div class="data-card fade-in">
+                <div class="data-card-icon">&#127919;</div>
+                <div class="data-card-number">72<span>%</span></div>
+                <div class="data-card-title">Exigen personalizacion</div>
+                <div class="data-card-text">Solo se comprometen con mensajes personalizados. LinkedIn permite segmentar por cargo, empresa y sector.</div>
+            </div>
+
+            <div class="data-card fade-in">
+                <div class="data-card-icon">&#128293;</div>
+                <div class="data-card-number">3<span>x</span></div>
+                <div class="data-card-title">Mas confianza que otras redes</div>
+                <div class="data-card-text">LinkedIn genera tres veces mas credibilidad para servicios profesionales que Instagram o Facebook.</div>
+            </div>
+
+            <div class="data-card fade-in">
+                <div class="data-card-icon">&#128188;</div>
+                <div class="data-card-number">60<span>M</span></div>
+                <div class="data-card-title">Tomadores de decisiones</div>
+                <div class="data-card-text">Directores, CFOs, duenos de empresas y responsables legales activos en la plataforma a nivel global.</div>
+            </div>
+
+            <div class="data-highlight fade-in">
+                <h3>El riesgo de no estar: invisibilidad</h3>
+                <p>Sin presencia en LinkedIn, un despacho con 20 anos de trayectoria se vuelve invisible ante nuevas generaciones de directivos. Competidores mas jovenes capturan la autoridad digital, y el crecimiento queda limitado a referidos.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="objectives">
+        <div class="section-header">
+            <span class="section-label">Estrategia</span>
+            <h2 class="section-title">Objetivos medibles<br>en 3 meses</h2>
+            <p class="section-subtitle">Cada objetivo tiene un KPI claro y una meta realista para el primer trimestre de ejecucion.</p>
+        </div>
+
+        <div class="objectives-grid">
+            <div class="objective-card fade-in">
+                <div class="objective-icon">&#128065;</div>
+                <div class="objective-title">Awareness</div>
+                <div class="objective-kpi">Seguidores cualificados</div>
+                <div class="objective-target">+500</div>
+            </div>
+
+            <div class="objective-card fade-in">
+                <div class="objective-icon">&#127942;</div>
+                <div class="objective-title">Autoridad</div>
+                <div class="objective-kpi">Engagement rate</div>
+                <div class="objective-target">3-5%</div>
+            </div>
+
+            <div class="objective-card fade-in">
+                <div class="objective-icon">&#128172;</div>
+                <div class="objective-title">Leads</div>
+                <div class="objective-kpi">Consultas cualificadas</div>
+                <div class="objective-target">15-20</div>
+            </div>
+
+            <div class="objective-card fade-in">
+                <div class="objective-icon">&#128226;</div>
+                <div class="objective-title">Posicionamiento</div>
+                <div class="objective-kpi">Menciones y compartidos</div>
+                <div class="objective-target">3 virales</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section" id="content">
+        <div class="section-header" style="max-width: 1200px; margin: 0 auto 4rem;">
+            <span class="section-label">Plan de Contenidos</span>
+            <h2 class="section-title">16 publicaciones al mes<br>con proposito</h2>
+            <p class="section-subtitle">Cada pieza de contenido esta disenada para educar, construir confianza y generar conversacion.</p>
+        </div>
+
+        <div class="content-week fade-in">
+            <div class="content-week-header">
+                <span class="content-week-badge">Semanal</span>
+                <span class="content-week-title">Ritmo de publicacion: 4 piezas por semana</span>
+            </div>
+            <p class="content-week-desc">Lunes (Educacion) -> Miercoles (Caso) -> Viernes (Opinion en video) -> Domingo (Humanidad de marca)</p>
+        </div>
+
+        <div class="content-pieces">
+            <div class="content-piece fade-in">
+                <div class="content-piece-header">
+                    <span class="content-piece-type">Carrusel Educativo</span>
+                    <span class="content-piece-freq">2x/mes</span>
+                </div>
+                <div class="content-piece-title">"5 errores fiscales que cuestan mas de $500k"</div>
+                <div class="content-piece-desc">Demostrar expertise, generar guardados y posicionar como referente.</div>
+                <div class="content-piece-time">3-4 hrs (redaccion + diseno)</div>
+            </div>
+
+            <div class="content-piece fade-in">
+                <div class="content-piece-header">
+                    <span class="content-piece-type">Caso / Experiencia</span>
+                    <span class="content-piece-freq">2x/mes</span>
+                </div>
+                <div class="content-piece-title">"Asi resolvimos una determinacion de $2M ante el SAT"</div>
+                <div class="content-piece-desc">Construir confianza con social proof real y resultados tangibles.</div>
+                <div class="content-piece-time">2-3 hrs</div>
+            </div>
+
+            <div class="content-piece fade-in">
+                <div class="content-piece-header">
+                    <span class="content-piece-type">Video Corto</span>
+                    <span class="content-piece-freq">4x/mes</span>
+                </div>
+                <div class="content-piece-title">"La nueva reforma fiscal 2026: que cambia?"</div>
+                <div class="content-piece-desc">Humanizar la marca, aumentar alcance organico y mostrar rostro.</div>
+                <div class="content-piece-time">4-5 hrs (guion + grabacion + edicion)</div>
+            </div>
+
+            <div class="content-piece fade-in">
+                <div class="content-piece-header">
+                    <span class="content-piece-type">Articulo Largo</span>
+                    <span class="content-piece-freq">1x/mes</span>
+                </div>
+                <div class="content-piece-title">"Analisis profundo de jurisprudencia reciente"</div>
+                <div class="content-piece-desc">SEO en LinkedIn, posicionamiento como thought leader del sector.</div>
+                <div class="content-piece-time">5-6 hrs</div>
+            </div>
+
+            <div class="content-piece fade-in">
+                <div class="content-piece-header">
+                    <span class="content-piece-type">Encuesta / Pregunta</span>
+                    <span class="content-piece-freq">2x/mes</span>
+                </div>
+                <div class="content-piece-title">"Cual es el mayor riesgo legal de tu empresa?"</div>
+                <div class="content-piece-desc">Engagement, entender la audiencia y generar conversacion.</div>
+                <div class="content-piece-time">1 hr</div>
+            </div>
+
+            <div class="content-piece fade-in">
+                <div class="content-piece-header">
+                    <span class="content-piece-type">Post de Hito</span>
+                    <span class="content-piece-freq">1x/mes</span>
+                </div>
+                <div class="content-piece-title">"20 anos defendiendo empresas mexicanas"</div>
+                <div class="content-piece-desc">Emocional, reforzar trayectoria y conectar con valores de marca.</div>
+                <div class="content-piece-time">2 hrs</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="timeline">
+        <div class="section-header">
+            <span class="section-label">Ejecucion</span>
+            <h2 class="section-title">Fases de implementacion<br>6 meses</h2>
+            <p class="section-subtitle">De la optimizacion de perfiles a la consolidacion de autoridad digital.</p>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline-item fade-in">
+                <span class="timeline-month">Mes 1</span>
+                <div class="timeline-content">
+                    <span class="timeline-phase">FASE 1</span>
+                    <h3 class="timeline-title">Fundamentos</h3>
+                    <p class="timeline-desc">Optimizacion del perfil de empresa y 2 perfiles de socios. Definicion de linea editorial y tono de voz. Creacion de plantillas visuales. Publicacion 3x/semana para calentar el algoritmo.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item fade-in">
+                <span class="timeline-month">Mes 2-3</span>
+                <div class="timeline-content">
+                    <span class="timeline-phase">FASE 2</span>
+                    <h3 class="timeline-title">Crecimiento</h3>
+                    <p class="timeline-desc">Publicacion 4x/semana. Primeros articulos largos. Inicio de campanas de LinkedIn Ads (presupuesto aparte). Analisis de metricas y ajustes estrategicos semanales.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item fade-in">
+                <span class="timeline-month">Mes 4-6</span>
+                <div class="timeline-content">
+                    <span class="timeline-phase">FASE 3</span>
+                    <h3 class="timeline-title">Consolidacion</h3>
+                    <p class="timeline-desc">Ritmo sostenido 4x/semana. Videos semanales. Articulos mensuales. Estrategia de colaboraciones y menciones. Reportes mensuales de ROI y ajustes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="profiles-section" id="profiles">
+        <div class="profiles-card fade-in">
+            <h3>Que significa "optimizacion de 2 perfiles de socios"?</h3>
+            <p>Ademas del perfil de empresa, gestionamos <strong>dos cuentas personales de LinkedIn</strong> de socios clave del despacho. El algoritmo de LinkedIn favorece los perfiles personales sobre los corporativos, por lo que esta estrategia multiplica el alcance organico.</p>
+            <p><strong>Lo que incluye para cada perfil:</strong></p>
+            <ul class="profiles-list">
+                <li>Foto de perfil profesional y banner personalizado alineado a la marca</li>
+                <li>Headline optimizada con palabras clave del sector legal</li>
+                <li>About/Summary redactado para posicionamiento en busquedas</li>
+                <li>Experiencia actualizada y enlazada al perfil de la empresa</li>
+                <li>Estrategia para solicitar recomendaciones de clientes</li>
+                <li>Configuracion para aparecer en busquedas de "abogado fiscal Mexico"</li>
+            </ul>
+            <p style="margin-top: 1rem; font-size: 0.9rem; color: var(--text-light);"><em>Por que 2 y no mas? Concentrar la autoridad en 1-2 voces clave genera mas impacto que dispersar esfuerzos en multiples perfiles inactivos.</em></p>
+        </div>
+    </section>
+
+    <section class="package-section" id="package">
+        <div class="section-header" style="position: relative; z-index: 2; max-width: 1200px; margin: 0 auto 4rem;">
+            <span class="section-label">Inversion</span>
+            <h2 class="section-title" style="color: var(--white);">Propuesta recomendada</h2>
+            <p class="section-subtitle">Disenado especificamente para las necesidades de Perez Vega Abogados.</p>
+        </div>
+
+        <div class="package-card fade-in">
+            <div class="package-name">Paquete Profesional</div>
+            <div class="package-client">Perez Vega Abogados</div>
+            <div class="package-price">$17,000</div>
+            <div class="package-price-note">MXN mensuales</div>
+            <div class="package-divider"></div>
+
+            <ul class="package-features">
+                <li>Estrategia de contenido mensual personalizada</li>
+                <li>16 publicaciones (diseno grafico + copy profesional)</li>
+                <li>4 videos cortos (guion + edicion basica)</li>
+                <li>1 articulo largo para posicionamiento SEO</li>
+                <li>Optimizacion de perfil de empresa + 2 perfiles de socios</li>
+                <li>Programacion y community management</li>
+                <li>Reporte mensual de metricas y KPIs</li>
+                <li>1 reunion de ajuste estrategico al mes</li>
+            </ul>
+
+            <div class="package-roi">
+                <p class="package-roi-text">
+                    <strong>ROI justificado:</strong> Un solo caso de derecho fiscal o corporativo genera honorarios de $50,000 a $200,000 MXN. Con una inversion de $17,000 mensuales, <strong>un solo cliente nuevo amortiza 3x a 12x la inversion</strong>.
+                </p>
+            </div>
+
+            <a href="mailto:contacto@perezvega.com" class="package-cta">
+                Iniciar proyecto
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" style="width: 20px; height: 20px;">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-logo">Perez Vega <span>Abogados</span></div>
+        <p class="footer-text">Propuesta estrategica de presencia digital en LinkedIn | 2026</p>
+    </footer>
+
+    <script>
+        const nav = document.getElementById('nav');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+
+        const fadeElements = document.querySelectorAll('.fade-in');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        fadeElements.forEach(el => observer.observe(el));
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
