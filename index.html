@@ -657,6 +657,52 @@
             box-shadow: 0 10px 40px rgba(201,168,76,0.3);
         }
 
+        .disclaimer-section {
+            background: var(--cream);
+            padding: 4rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .disclaimer-card {
+            background: var(--white);
+            border-radius: 16px;
+            padding: 2.5rem;
+            border: 1px solid var(--cream-dark);
+            max-width: 800px;
+            margin: 0 auto;
+            border-left: 4px solid var(--gold);
+        }
+        .disclaimer-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            color: var(--navy);
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+        .disclaimer-card h3::before {
+            content: '!';
+            width: 28px; height: 28px;
+            background: var(--gold);
+            color: var(--navy);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1rem;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+        .disclaimer-card p {
+            color: var(--text-medium);
+            margin-bottom: 1rem;
+            line-height: 1.8;
+            font-size: 0.95rem;
+        }
+        .disclaimer-card p:last-child { margin-bottom: 0; }
+        .disclaimer-card strong { color: var(--navy); }
+
         .profiles-section {
             background: var(--white);
             padding: 4rem 2rem;
@@ -1019,8 +1065,8 @@
         <div class="package-card fade-in">
             <div class="package-name">Paquete Profesional</div>
             <div class="package-client">Pérez Vega Abogados</div>
-            <div class="package-price">$15,000</div>
-            <div class="package-price-note">MXN mensuales + IVA</div>
+            <div class="package-price">$16,000</div>
+            <div class="package-price-note">MXN mensuales sin IVA</div>
             <div class="package-divider"></div>
 
             <ul class="package-features">
@@ -1040,6 +1086,14 @@
                     <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
                 </svg>
             </a>
+        </div>
+    </section>
+
+    <section class="disclaimer-section" id="disclaimer">
+        <div class="disclaimer-card fade-in">
+            <h3>Consideraciones importantes del servicio</h3>
+            <p>En la <strong>reunión mensual</strong> agendada se levantarán las grabaciones de video y/o audio que se publicarán durante el mes. Si existiera algún tema extraordinario que abordar, agendamos una nueva sesión. Todo se realiza en las <strong>instalaciones del despacho</strong>; el tiempo de logística para las grabaciones no excede de <strong>1 hora</strong>.</p>
+            <p>Este servicio incluye: <strong>diseño, edición de video y audio, responding de comentarios en LinkedIn</strong> tanto en privado como en público, y por supuesto incluye la <strong>grabación de video</strong> previa aprobación de los guiones que también redactaré y enviaré <strong>2 días antes</strong> de la fecha agendada.</p>
         </div>
     </section>
 
